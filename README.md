@@ -66,16 +66,62 @@
 
 ---
 
-## 📊 GitHub Statistics
+
+---
+
+<h2 align="center">📊 GitHub Analytics</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Welcome+to+my+coding+journey!+%F0%9F%9A%80;Building+Amazing+Projects+%F0%9F%92%BB;Always+Learning+New+Technologies+%E2%9C%A8;Turning+Ideas+Into+Reality+%F0%9F%92%A1" />
 </p>
 
+
+
+<!-- ANIMATED DEVELOPER CHARACTER -->
+
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="assets/vihas-anime.gif"
+       width="230"
+       alt="Vihas animated developer character"/>
 </p>
+
+
+
+<!-- GITHUB STATISTICS -->
+
+
+<h3 align="center">💻 My GitHub Statistics</h3>
+
+<p align="center">
+  <img width="49%"
+       src="https://github-readme-stats.vercel.app/api?username=vihas-gamage&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15&include_all_commits=true"
+       alt="GitHub Statistics"/>
+
+  <img width="49%"
+       src="https://github-readme-stats.vercel.app/api/top-langs/?username=vihas-gamage&layout=compact&theme=tokyonight&hide_border=true&border_radius=15"
+       alt="Most Used Languages"/>
+</p>
+
+
+
+
+<!-- GITHUB TROPHIES -->
+
+
+
+<!-- FOOTER ANIMATION -->
+
+
+<h3 align="center">
+  💡 Learn • Build • Innovate • Repeat 🚀
+</h3>
+
+<p align="center">
+  <i>Thanks for visiting my GitHub profile!</i>
+</p>
+
+---
+
 
 ---
 
