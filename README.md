@@ -38,7 +38,7 @@
 </td>
 <td width="38%" align="center" valign="middle">
 
-<img src="assets/vihas-anime.gif" width="100%" alt="Animated anime developer character"/>
+<img src="Animated Pixel Developer Grid.gif" width="100%" alt="Animated anime developer character"/>
 
 </td>
 </tr>
