@@ -27,7 +27,7 @@
 <a href="https://www.linkedin.com/in/vihas-sethika-633920388/">
   <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="[YOUR_GITHUB_URL](https://github.com/vihas-gamage)">
+<a href="https://github.com/vihas-gamage">
   <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="mailto:vihasgamage2007@gmail.com">
